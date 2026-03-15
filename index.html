@@ -1,0 +1,703 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>VIJAYASTRA — Complete Guide for Big 4 Articleship Interviews</title>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700;900&family=Syne:wght@400;600;700;800&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet"/>
+<style>
+  :root {
+    --gold: #F5A623;
+    --gold2: #FFD166;
+    --deep: #0A0F2C;
+    --navy: #0D1B4B;
+    --crimson: #E63946;
+    --teal: #06D6A0;
+    --sky: #4CC9F0;
+    --white: #FFFFFF;
+    --offwhite: #F8F7F2;
+    --text: #1a1a2e;
+  }
+
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+
+  html { scroll-behavior: smooth; }
+
+  body {
+    font-family: 'DM Sans', sans-serif;
+    background: var(--offwhite);
+    color: var(--text);
+    overflow-x: hidden;
+  }
+
+  /* ── NAVBAR ── */
+  nav {
+    position: fixed; top: 0; width: 100%; z-index: 999;
+    background: rgba(10, 15, 44, 0.96);
+    backdrop-filter: blur(12px);
+    padding: 16px 48px;
+    display: flex; align-items: center; justify-content: space-between;
+    border-bottom: 2px solid var(--gold);
+  }
+  .nav-logo {
+    font-family: 'Playfair Display', serif;
+    font-size: 1.6rem; font-weight: 900;
+    color: var(--gold);
+    letter-spacing: 2px;
+  }
+  .nav-logo span { color: var(--white); }
+  .nav-links { display: flex; gap: 32px; list-style: none; }
+  .nav-links a {
+    color: rgba(255,255,255,0.8); text-decoration: none;
+    font-family: 'Syne', sans-serif; font-size: 0.85rem; font-weight: 600;
+    letter-spacing: 1.5px; text-transform: uppercase;
+    transition: color 0.3s;
+  }
+  .nav-links a:hover { color: var(--gold); }
+
+  /* ── HERO ── */
+  #hero {
+    min-height: 100vh;
+    background: var(--deep);
+    position: relative; overflow: hidden;
+    display: flex; align-items: center;
+    padding: 100px 48px 60px;
+  }
+  .hero-bg {
+    position: absolute; inset: 0;
+    background:
+      radial-gradient(ellipse at 70% 50%, rgba(245,166,35,0.18) 0%, transparent 60%),
+      radial-gradient(ellipse at 10% 80%, rgba(76,201,240,0.12) 0%, transparent 50%),
+      radial-gradient(ellipse at 50% 0%, rgba(230,57,70,0.1) 0%, transparent 40%);
+  }
+  .hero-grid {
+    position: absolute; inset: 0; opacity: 0.04;
+    background-image: linear-gradient(var(--gold) 1px, transparent 1px),
+      linear-gradient(90deg, var(--gold) 1px, transparent 1px);
+    background-size: 60px 60px;
+  }
+  .hero-content {
+    position: relative; z-index: 2;
+    max-width: 700px;
+  }
+  .hero-badge {
+    display: inline-block;
+    background: linear-gradient(135deg, var(--crimson), #ff6b6b);
+    color: white; padding: 6px 20px;
+    border-radius: 50px; font-size: 0.75rem;
+    font-family: 'Syne', sans-serif; font-weight: 700;
+    letter-spacing: 2px; text-transform: uppercase;
+    margin-bottom: 24px;
+    animation: pulse 2s infinite;
+  }
+  @keyframes pulse {
+    0%, 100% { box-shadow: 0 0 0 0 rgba(230,57,70,0.4); }
+    50% { box-shadow: 0 0 0 12px rgba(230,57,70,0); }
+  }
+  .hero-title {
+    font-family: 'Playfair Display', serif;
+    font-size: clamp(3.5rem, 8vw, 6.5rem);
+    font-weight: 900; line-height: 1;
+    color: var(--white);
+    margin-bottom: 8px;
+    animation: fadeUp 0.8s ease both;
+  }
+  .hero-title .gold { color: var(--gold); }
+  .hero-subtitle {
+    font-family: 'Syne', sans-serif;
+    font-size: clamp(1rem, 2vw, 1.3rem);
+    color: rgba(255,255,255,0.7);
+    margin-bottom: 32px;
+    line-height: 1.6;
+    animation: fadeUp 0.8s 0.2s ease both;
+  }
+  .hero-tags {
+    display: flex; flex-wrap: wrap; gap: 10px;
+    margin-bottom: 40px;
+    animation: fadeUp 0.8s 0.4s ease both;
+  }
+  .tag {
+    background: rgba(255,255,255,0.07);
+    border: 1px solid rgba(255,255,255,0.15);
+    color: var(--gold2); padding: 6px 16px;
+    border-radius: 50px; font-size: 0.8rem;
+    font-family: 'Syne', sans-serif; font-weight: 600;
+  }
+  .hero-cta {
+    display: flex; gap: 16px; flex-wrap: wrap;
+    animation: fadeUp 0.8s 0.6s ease both;
+  }
+  .btn-primary {
+    background: linear-gradient(135deg, var(--gold), #e8940f);
+    color: var(--deep); padding: 16px 36px;
+    border-radius: 8px; text-decoration: none;
+    font-family: 'Syne', sans-serif; font-weight: 800;
+    font-size: 0.95rem; letter-spacing: 1px;
+    transition: transform 0.2s, box-shadow 0.2s;
+    display: inline-flex; align-items: center; gap: 8px;
+    box-shadow: 0 8px 30px rgba(245,166,35,0.4);
+  }
+  .btn-primary:hover { transform: translateY(-3px); box-shadow: 0 12px 40px rgba(245,166,35,0.5); }
+  .btn-secondary {
+    background: transparent;
+    color: white; padding: 16px 36px;
+    border-radius: 8px; text-decoration: none;
+    font-family: 'Syne', sans-serif; font-weight: 700;
+    font-size: 0.95rem; letter-spacing: 1px;
+    border: 2px solid rgba(255,255,255,0.3);
+    transition: all 0.2s;
+    display: inline-flex; align-items: center; gap: 8px;
+  }
+  .btn-secondary:hover { border-color: var(--gold); color: var(--gold); }
+
+  .hero-visual {
+    position: absolute; right: 48px; top: 50%;
+    transform: translateY(-50%);
+    width: 340px;
+    animation: float 4s ease-in-out infinite;
+  }
+  @keyframes float {
+    0%, 100% { transform: translateY(-50%) translateY(0); }
+    50% { transform: translateY(-50%) translateY(-18px); }
+  }
+  .book-mockup {
+    width: 100%; background: linear-gradient(135deg, var(--navy), #1a2a6c);
+    border-radius: 12px; padding: 40px 32px;
+    border: 1px solid rgba(245,166,35,0.3);
+    box-shadow: 0 30px 80px rgba(0,0,0,0.5), 0 0 60px rgba(245,166,35,0.15);
+    position: relative; overflow: hidden;
+  }
+  .book-mockup::before {
+    content: ''; position: absolute; top: 0; left: 0; right: 0; height: 4px;
+    background: linear-gradient(90deg, var(--gold), var(--crimson), var(--teal));
+  }
+  .book-mockup-title {
+    font-family: 'Playfair Display', serif;
+    font-size: 2.2rem; font-weight: 900;
+    color: var(--gold); line-height: 1; margin-bottom: 8px;
+  }
+  .book-mockup-sub {
+    color: rgba(255,255,255,0.6); font-size: 0.78rem;
+    font-family: 'Syne', sans-serif; letter-spacing: 1px;
+    text-transform: uppercase; margin-bottom: 24px;
+  }
+  .book-stat {
+    display: flex; align-items: center; gap: 12px;
+    padding: 10px 0; border-bottom: 1px solid rgba(255,255,255,0.06);
+  }
+  .book-stat-icon { font-size: 1.2rem; }
+  .book-stat-text { color: rgba(255,255,255,0.8); font-size: 0.82rem; }
+  .book-author-tag {
+    margin-top: 20px; padding: 10px 16px;
+    background: rgba(245,166,35,0.1); border-radius: 8px;
+    border-left: 3px solid var(--gold);
+    color: var(--gold2); font-size: 0.8rem;
+    font-family: 'Syne', sans-serif; font-weight: 600;
+  }
+
+  @keyframes fadeUp {
+    from { opacity: 0; transform: translateY(30px); }
+    to { opacity: 1; transform: translateY(0); }
+  }
+
+  /* ── STATS STRIP ── */
+  .stats-strip {
+    background: linear-gradient(135deg, var(--gold), #e8940f);
+    padding: 28px 48px;
+    display: flex; justify-content: center;
+    gap: 60px; flex-wrap: wrap;
+  }
+  .stat-item { text-align: center; }
+  .stat-num {
+    font-family: 'Playfair Display', serif;
+    font-size: 2.2rem; font-weight: 900;
+    color: var(--deep); line-height: 1;
+  }
+  .stat-label {
+    font-family: 'Syne', sans-serif;
+    font-size: 0.75rem; font-weight: 700;
+    color: rgba(10,15,44,0.7); letter-spacing: 1.5px;
+    text-transform: uppercase; margin-top: 4px;
+  }
+
+  /* ── SECTIONS ── */
+  section { padding: 100px 48px; }
+
+  .section-label {
+    font-family: 'Syne', sans-serif;
+    font-size: 0.75rem; font-weight: 800;
+    letter-spacing: 4px; text-transform: uppercase;
+    color: var(--crimson); margin-bottom: 12px;
+  }
+  .section-title {
+    font-family: 'Playfair Display', serif;
+    font-size: clamp(2rem, 4vw, 3rem);
+    font-weight: 900; line-height: 1.1;
+    color: var(--deep); margin-bottom: 20px;
+  }
+  .section-title .accent { color: var(--gold); }
+  .section-desc {
+    font-size: 1.05rem; color: #555;
+    line-height: 1.8; max-width: 600px;
+  }
+
+  /* ── ABOUT BOOK ── */
+  #about-book { background: var(--offwhite); }
+  .about-grid {
+    display: grid; grid-template-columns: 1fr 1fr;
+    gap: 80px; align-items: center;
+    max-width: 1100px; margin: 0 auto;
+  }
+  .features-list { margin-top: 32px; display: flex; flex-direction: column; gap: 16px; }
+  .feature-item {
+    display: flex; gap: 16px; align-items: flex-start;
+    padding: 16px 20px; border-radius: 12px;
+    background: white;
+    box-shadow: 0 2px 20px rgba(0,0,0,0.05);
+    transition: transform 0.2s, box-shadow 0.2s;
+    border-left: 4px solid var(--gold);
+  }
+  .feature-item:hover { transform: translateX(6px); box-shadow: 0 4px 30px rgba(0,0,0,0.1); }
+  .feature-icon { font-size: 1.4rem; flex-shrink: 0; margin-top: 2px; }
+  .feature-text h4 {
+    font-family: 'Syne', sans-serif; font-weight: 700;
+    font-size: 0.95rem; color: var(--deep); margin-bottom: 4px;
+  }
+  .feature-text p { font-size: 0.85rem; color: #777; line-height: 1.5; }
+
+  .chapters-grid {
+    display: grid; grid-template-columns: 1fr 1fr;
+    gap: 12px; margin-top: 24px;
+  }
+  .chapter-pill {
+    background: linear-gradient(135deg, var(--navy), #1a2a6c);
+    color: white; padding: 12px 16px;
+    border-radius: 10px; font-size: 0.82rem;
+    font-family: 'Syne', sans-serif; font-weight: 600;
+    display: flex; align-items: center; gap: 8px;
+    transition: transform 0.2s;
+  }
+  .chapter-pill:hover { transform: scale(1.03); }
+  .chapter-pill .num {
+    background: var(--gold); color: var(--deep);
+    width: 24px; height: 24px; border-radius: 50%;
+    display: flex; align-items: center; justify-content: center;
+    font-size: 0.7rem; font-weight: 800; flex-shrink: 0;
+  }
+
+  /* ── AUTHOR ── */
+  #about-author {
+    background: var(--deep);
+    position: relative; overflow: hidden;
+  }
+  #about-author::before {
+    content: ''; position: absolute; inset: 0;
+    background: radial-gradient(ellipse at 80% 50%, rgba(245,166,35,0.12) 0%, transparent 60%);
+  }
+  .author-grid {
+    display: grid; grid-template-columns: auto 1fr;
+    gap: 80px; align-items: center;
+    max-width: 1100px; margin: 0 auto;
+    position: relative; z-index: 1;
+  }
+  .author-card {
+    background: rgba(255,255,255,0.05);
+    border: 1px solid rgba(245,166,35,0.2);
+    border-radius: 20px; padding: 40px;
+    text-align: center; min-width: 280px;
+    backdrop-filter: blur(10px);
+  }
+  .author-avatar {
+    width: 120px; height: 120px; border-radius: 50%;
+    background: linear-gradient(135deg, var(--gold), var(--crimson));
+    display: flex; align-items: center; justify-content: center;
+    margin: 0 auto 20px; font-size: 3rem;
+    box-shadow: 0 0 40px rgba(245,166,35,0.4);
+  }
+  .author-name {
+    font-family: 'Playfair Display', serif;
+    font-size: 1.4rem; font-weight: 900;
+    color: var(--white); margin-bottom: 6px;
+  }
+  .author-role {
+    font-family: 'Syne', sans-serif;
+    font-size: 0.8rem; color: var(--gold);
+    letter-spacing: 2px; text-transform: uppercase;
+    margin-bottom: 20px;
+  }
+  .author-linkedin {
+    display: inline-flex; align-items: center; gap: 8px;
+    background: #0077B5; color: white;
+    padding: 10px 20px; border-radius: 8px;
+    text-decoration: none; font-family: 'Syne', sans-serif;
+    font-size: 0.82rem; font-weight: 700;
+    transition: transform 0.2s, box-shadow 0.2s;
+  }
+  .author-linkedin:hover { transform: translateY(-2px); box-shadow: 0 8px 20px rgba(0,119,181,0.4); }
+  .author-content .section-title { color: var(--white); }
+  .author-content .section-desc { color: rgba(255,255,255,0.7); }
+  .author-content .section-label { color: var(--teal); }
+  .author-highlights {
+    display: flex; flex-wrap: wrap; gap: 12px; margin-top: 32px;
+  }
+  .highlight-chip {
+    background: rgba(255,255,255,0.07);
+    border: 1px solid rgba(255,255,255,0.12);
+    color: rgba(255,255,255,0.85);
+    padding: 8px 18px; border-radius: 50px;
+    font-size: 0.82rem; font-family: 'Syne', sans-serif;
+    font-weight: 600;
+  }
+
+  /* ── DOWNLOAD ── */
+  #download {
+    background: linear-gradient(135deg, #fff9ee, #fff3d6);
+    position: relative; overflow: hidden;
+  }
+  #download::before {
+    content: 'FREE'; position: absolute;
+    right: -40px; top: 40px;
+    font-family: 'Playfair Display', serif;
+    font-size: 10rem; font-weight: 900;
+    color: rgba(245,166,35,0.08);
+    transform: rotate(-15deg);
+    pointer-events: none;
+  }
+  .download-center { max-width: 700px; margin: 0 auto; text-align: center; }
+  .download-card {
+    background: white; border-radius: 24px;
+    padding: 60px 48px; margin-top: 48px;
+    box-shadow: 0 20px 80px rgba(245,166,35,0.15);
+    border: 2px solid rgba(245,166,35,0.2);
+    position: relative; z-index: 1;
+  }
+  .download-icon { font-size: 4rem; margin-bottom: 20px; }
+  .download-title {
+    font-family: 'Playfair Display', serif;
+    font-size: 2rem; font-weight: 900; color: var(--deep);
+    margin-bottom: 12px;
+  }
+  .download-sub { color: #777; font-size: 0.95rem; line-height: 1.6; margin-bottom: 32px; }
+  .download-features {
+    display: flex; justify-content: center; gap: 24px;
+    flex-wrap: wrap; margin-bottom: 36px;
+  }
+  .dl-feat {
+    display: flex; align-items: center; gap: 8px;
+    font-family: 'Syne', sans-serif; font-size: 0.82rem;
+    font-weight: 600; color: #444;
+  }
+  .dl-feat span { color: var(--teal); font-size: 1.1rem; }
+  .btn-download {
+    display: inline-flex; align-items: center; gap: 12px;
+    background: linear-gradient(135deg, var(--deep), #1a2a6c);
+    color: white; padding: 18px 48px;
+    border-radius: 12px; text-decoration: none;
+    font-family: 'Syne', sans-serif; font-weight: 800;
+    font-size: 1rem; letter-spacing: 1px;
+    transition: transform 0.2s, box-shadow 0.2s;
+    box-shadow: 0 8px 30px rgba(10,15,44,0.3);
+  }
+  .btn-download:hover { transform: translateY(-4px); box-shadow: 0 16px 50px rgba(10,15,44,0.4); }
+  .free-tag {
+    display: inline-block; background: var(--teal); color: var(--deep);
+    padding: 4px 14px; border-radius: 50px;
+    font-family: 'Syne', sans-serif; font-size: 0.75rem;
+    font-weight: 800; letter-spacing: 2px;
+    margin-bottom: 16px;
+  }
+
+  /* ── CONTACT ── */
+  #contact { background: var(--offwhite); }
+  .contact-grid {
+    display: grid; grid-template-columns: 1fr 1fr;
+    gap: 80px; max-width: 1100px; margin: 0 auto;
+  }
+  .contact-form { background: white; border-radius: 20px; padding: 48px; box-shadow: 0 4px 40px rgba(0,0,0,0.06); }
+  .form-group { margin-bottom: 24px; }
+  .form-group label {
+    display: block; font-family: 'Syne', sans-serif;
+    font-size: 0.8rem; font-weight: 700;
+    letter-spacing: 1.5px; text-transform: uppercase;
+    color: var(--deep); margin-bottom: 8px;
+  }
+  .form-group input,
+  .form-group textarea {
+    width: 100%; padding: 14px 18px;
+    border: 2px solid #eee; border-radius: 10px;
+    font-family: 'DM Sans', sans-serif; font-size: 0.95rem;
+    color: var(--text); transition: border-color 0.2s;
+    outline: none; resize: vertical;
+  }
+  .form-group input:focus,
+  .form-group textarea:focus { border-color: var(--gold); }
+  .btn-submit {
+    width: 100%; padding: 16px;
+    background: linear-gradient(135deg, var(--gold), #e8940f);
+    color: var(--deep); border: none; border-radius: 10px;
+    font-family: 'Syne', sans-serif; font-weight: 800;
+    font-size: 1rem; cursor: pointer;
+    transition: transform 0.2s, box-shadow 0.2s;
+    box-shadow: 0 6px 24px rgba(245,166,35,0.4);
+  }
+  .btn-submit:hover { transform: translateY(-2px); box-shadow: 0 10px 30px rgba(245,166,35,0.5); }
+  .contact-info { padding-top: 16px; }
+  .contact-item {
+    display: flex; gap: 20px; align-items: flex-start;
+    padding: 24px; border-radius: 16px;
+    background: white; margin-bottom: 16px;
+    box-shadow: 0 2px 20px rgba(0,0,0,0.04);
+    transition: transform 0.2s;
+  }
+  .contact-item:hover { transform: translateY(-3px); }
+  .contact-icon {
+    width: 48px; height: 48px; border-radius: 12px;
+    display: flex; align-items: center; justify-content: center;
+    font-size: 1.3rem; flex-shrink: 0;
+  }
+  .ci-linkedin { background: rgba(0,119,181,0.1); }
+  .ci-book { background: rgba(245,166,35,0.1); }
+  .contact-item-title {
+    font-family: 'Syne', sans-serif; font-weight: 700;
+    font-size: 0.9rem; color: var(--deep); margin-bottom: 4px;
+  }
+  .contact-item-val { font-size: 0.85rem; color: #777; }
+  .contact-item-val a { color: #0077B5; text-decoration: none; word-break: break-all; }
+  .contact-item-val a:hover { text-decoration: underline; }
+
+  /* ── FOOTER ── */
+  footer {
+    background: var(--deep);
+    padding: 40px 48px;
+    text-align: center;
+    border-top: 3px solid var(--gold);
+  }
+  .footer-logo {
+    font-family: 'Playfair Display', serif;
+    font-size: 2rem; font-weight: 900;
+    color: var(--gold); margin-bottom: 12px;
+  }
+  .footer-sub { color: rgba(255,255,255,0.4); font-size: 0.85rem; }
+  .footer-sub a { color: var(--gold); text-decoration: none; }
+
+  /* ── RESPONSIVE ── */
+  @media (max-width: 900px) {
+    nav { padding: 14px 24px; }
+    .nav-links { display: none; }
+    section { padding: 70px 24px; }
+    .about-grid, .author-grid, .contact-grid { grid-template-columns: 1fr; gap: 40px; }
+    .hero-visual { display: none; }
+    #hero { padding: 100px 24px 60px; }
+    .stats-strip { gap: 32px; padding: 24px; }
+    .chapters-grid { grid-template-columns: 1fr; }
+    .download-card { padding: 40px 24px; }
+    footer { padding: 30px 24px; }
+  }
+</style>
+</head>
+<body>
+
+<!-- NAV -->
+<nav>
+  <div class="nav-logo">VIJAY<span>ASTRA</span></div>
+  <ul class="nav-links">
+    <li><a href="#about-book">The Book</a></li>
+    <li><a href="#about-author">Author</a></li>
+    <li><a href="#download">Free Download</a></li>
+    <li><a href="#contact">Contact</a></li>
+  </ul>
+</nav>
+
+<!-- HERO -->
+<section id="hero">
+  <div class="hero-bg"></div>
+  <div class="hero-grid"></div>
+  <div class="hero-content">
+    <div class="hero-badge">🏆 Free Educational Resource</div>
+    <div class="hero-title">VIJAY<span class="gold">ASTRA</span></div>
+    <div class="hero-subtitle">Your Complete Weapon for Cracking<br/>Big 4, Big 6 & Big 10 Articleship Interviews</div>
+    <div class="hero-tags">
+      <span class="tag">📊 Statutory Audit</span>
+      <span class="tag">💰 Direct Tax & GST</span>
+      <span class="tag">🔍 Internal Audit</span>
+      <span class="tag">📈 TAS / M&A</span>
+      <span class="tag">✍️ 150+ Q&A</span>
+    </div>
+    <div class="hero-cta">
+      <a href="#download" class="btn-primary">📥 Read Free Now</a>
+      <a href="#about-book" class="btn-secondary">Explore the Book →</a>
+    </div>
+  </div>
+  <div class="hero-visual">
+    <div class="book-mockup">
+      <div class="book-mockup-title">VIJAYASTRA</div>
+      <div class="book-mockup-sub">Big 4 Interview Mastery Guide</div>
+      <div class="book-stat"><span class="book-stat-icon">📚</span><span class="book-stat-text">15 In-Depth Chapters</span></div>
+      <div class="book-stat"><span class="book-stat-icon">❓</span><span class="book-stat-text">150+ Real Interview Q&A</span></div>
+      <div class="book-stat"><span class="book-stat-icon">⭐</span><span class="book-stat-text">Big 4 Experiences Shared</span></div>
+      <div class="book-stat"><span class="book-stat-icon">🎯</span><span class="book-stat-text">STAR Method & Body Language</span></div>
+      <div class="book-stat"><span class="book-stat-icon">⚡</span><span class="book-stat-text">Rapid Revision Sheet</span></div>
+      <div class="book-author-tag">By Shivang Srivastav</div>
+    </div>
+  </div>
+</section>
+
+<!-- STATS -->
+<div class="stats-strip">
+  <div class="stat-item"><div class="stat-num">15</div><div class="stat-label">Chapters</div></div>
+  <div class="stat-item"><div class="stat-num">150+</div><div class="stat-label">Interview Q&A</div></div>
+  <div class="stat-item"><div class="stat-num">Big 4</div><div class="stat-label">Firms Covered</div></div>
+  <div class="stat-item"><div class="stat-num">100%</div><div class="stat-label">Free</div></div>
+</div>
+
+<!-- ABOUT BOOK -->
+<section id="about-book">
+  <div class="about-grid">
+    <div>
+      <div class="section-label">About the Book</div>
+      <h2 class="section-title">Everything You Need to <span class="accent">Win</span> Your Interview</h2>
+      <p class="section-desc">Vijayastra is the most comprehensive free resource for CA students targeting articleship at the Big 4, Big 6 and Big 10 firms. Packed with real interview questions, detailed answers, pro tips, and colour-coded summaries — it's your complete battle weapon.</p>
+      <div class="features-list">
+        <div class="feature-item">
+          <div class="feature-icon">📋</div>
+          <div class="feature-text"><h4>Resume Preparation Guide</h4><p>Tailored specifically for Big 4 applications — stand out from thousands of applicants.</p></div>
+        </div>
+        <div class="feature-item">
+          <div class="feature-icon">🎤</div>
+          <div class="feature-text"><h4>Communication & STAR Method</h4><p>Body language, tone, structure — master the soft skills that interviewers notice first.</p></div>
+        </div>
+        <div class="feature-item">
+          <div class="feature-icon">💼</div>
+          <div class="feature-text"><h4>Real Big 4 Experiences</h4><p>Learn from actual interview stories — what really happened, what worked, what didn't.</p></div>
+        </div>
+        <div class="feature-item">
+          <div class="feature-icon">⚡</div>
+          <div class="feature-text"><h4>Rapid Revision Sheet</h4><p>Everything critical on one page — perfect for last-minute review before your interview.</p></div>
+        </div>
+      </div>
+    </div>
+    <div>
+      <div class="section-label">15 Chapters Covering</div>
+      <h2 class="section-title">Deep <span class="accent">Coverage</span> Across All Domains</h2>
+      <div class="chapters-grid">
+        <div class="chapter-pill"><span class="num">01</span>Statutory Audit</div>
+        <div class="chapter-pill"><span class="num">02</span>Internal Audit</div>
+        <div class="chapter-pill"><span class="num">03</span>Direct Tax</div>
+        <div class="chapter-pill"><span class="num">04</span>GST Deep Dive</div>
+        <div class="chapter-pill"><span class="num">05</span>Transfer Pricing</div>
+        <div class="chapter-pill"><span class="num">06</span>FDD</div>
+        <div class="chapter-pill"><span class="num">07</span>Valuation</div>
+        <div class="chapter-pill"><span class="num">08</span>M&A (TAS Roles)</div>
+        <div class="chapter-pill"><span class="num">09</span>Resume Writing</div>
+        <div class="chapter-pill"><span class="num">10</span>Body Language</div>
+        <div class="chapter-pill"><span class="num">11</span>STAR Method</div>
+        <div class="chapter-pill"><span class="num">12</span>Real Experiences</div>
+        <div class="chapter-pill"><span class="num">13</span>Pro Tip Boxes</div>
+        <div class="chapter-pill"><span class="num">14</span>Quick-Ref Tables</div>
+        <div class="chapter-pill"><span class="num">15</span>Rapid Revision</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- AUTHOR -->
+<section id="about-author">
+  <div class="author-grid">
+    <div class="author-card">
+      <div class="author-avatar">👤</div>
+      <div class="author-name">Shivang Srivastav</div>
+      <div class="author-role">Author & CA Aspirant</div>
+      <a href="https://www.linkedin.com/in/shivang-srivastav-3131612b0" target="_blank" class="author-linkedin">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="white"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 01-2.063-2.065 2.064 2.064 0 112.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>
+        Connect on LinkedIn
+      </a>
+    </div>
+    <div class="author-content">
+      <div class="section-label">About the Author</div>
+      <h2 class="section-title">Meet <span class="accent">Shivang</span> Srivastav</h2>
+      <p class="section-desc">Shivang Srivastav is a passionate CA aspirant who created Vijayastra to bridge the gap between preparation and performance for articleship interviews. Having deeply researched Big 4 interview processes and compiled real interview experiences, Shivang built this guide to give every CA student a genuine fighting chance at landing their dream firm — completely free of cost.</p>
+      <div class="author-highlights">
+        <span class="highlight-chip">🎯 Big 4 Research Expert</span>
+        <span class="highlight-chip">📚 Educational Content Creator</span>
+        <span class="highlight-chip">💡 CA Interview Strategist</span>
+        <span class="highlight-chip">🆓 Free Resource Advocate</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- DOWNLOAD -->
+<section id="download">
+  <div class="download-center">
+    <div class="section-label" style="text-align:center">Free Download</div>
+    <h2 class="section-title" style="text-align:center">Get <span class="accent">Vijayastra</span> Free</h2>
+    <p class="section-desc" style="text-align:center;margin:0 auto">No signup, no payment, no strings attached. Download your complete interview preparation guide and start winning.</p>
+    <div class="download-card">
+      <div class="free-tag">100% FREE</div>
+      <div class="download-icon">📥</div>
+      <div class="download-title">Download Vijayastra Now</div>
+      <p class="download-sub">Complete guide — 15 chapters, 150+ questions, rapid revision sheet, pro tips, and colour-coded summaries. Everything you need in one file.</p>
+      <div class="download-features">
+        <div class="dl-feat"><span>✅</span> PDF Format</div>
+        <div class="dl-feat"><span>✅</span> No Signup Required</div>
+        <div class="dl-feat"><span>✅</span> Instant Access</div>
+        <div class="dl-feat"><span>✅</span> Mobile Friendly</div>
+      </div>
+      <a href="https://www.pdffiller.com/s/r9PB8ZlDQg" target="_blank" class="btn-download">
+        📄 Read / Download Free
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section id="contact">
+  <div class="contact-grid">
+    <div>
+      <div class="section-label">Get in Touch</div>
+      <h2 class="section-title">Have a <span class="accent">Question?</span></h2>
+      <p class="section-desc">Whether you have questions about the book, want to share your interview experience, or just want to connect — reach out!</p>
+      <div style="margin-top: 40px;">
+        <div class="contact-item">
+          <div class="contact-icon ci-linkedin">💼</div>
+          <div>
+            <div class="contact-item-title">LinkedIn</div>
+            <div class="contact-item-val"><a href="https://www.linkedin.com/in/shivang-srivastav-3131612b0" target="_blank">Shivang Srivastav — Connect Here</a></div>
+          </div>
+        </div>
+        <div class="contact-item">
+          <div class="contact-icon ci-book">📖</div>
+          <div>
+            <div class="contact-item-title">Free Book Link</div>
+            <div class="contact-item-val"><a href="https://www.pdffiller.com/s/r9PB8ZlDQg" target="_blank">pdffiller.com — Vijayastra PDF</a></div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="contact-form">
+      <h3 style="font-family:'Playfair Display',serif;font-size:1.5rem;margin-bottom:28px;color:var(--deep)">Send a Message</h3>
+      <div class="form-group">
+        <label>Your Name</label>
+        <input type="text" placeholder="Enter your name"/>
+      </div>
+      <div class="form-group">
+        <label>Email Address</label>
+        <input type="email" placeholder="your@email.com"/>
+      </div>
+      <div class="form-group">
+        <label>Message</label>
+        <textarea rows="5" placeholder="Your question, feedback, or interview experience..."></textarea>
+      </div>
+      <button class="btn-submit" onclick="alert('Thank you for your message! Shivang will get back to you soon.')">Send Message 🚀</button>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <div class="footer-logo">VIJAYASTRA</div>
+  <p class="footer-sub">Created with ❤️ by <a href="https://www.linkedin.com/in/shivang-srivastav-3131612b0" target="_blank">Shivang Srivastav</a> · Free for all CA Students · <a href="https://www.pdffiller.com/s/r9PB8ZlDQg" target="_blank">Download Free</a></p>
+</footer>
+
+</body>
+</html>
